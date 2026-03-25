@@ -1,0 +1,33 @@
+# Secrets and local environment files
+Backend/.env
+Backend/.env.*
+*.env
+*.env.*
+!.env.example
+!.env*.example
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+coverage/
+coverage.out
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
